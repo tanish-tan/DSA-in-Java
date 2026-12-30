@@ -10,13 +10,13 @@ A repository documenting my learning and implementation of **Data Structures and
 - [x] Conditional Statements
 - [x] Loops
 - [x] Pattern Printing
-- [ ] Advanced Pattern Problems
-- [ ] Functions and Methods
-- [ ] Function Practice Problems
+- [x] Advanced Pattern Problems
+- [x] Functions and Methods
+- [x] Function Practice Problems
 
 ### 02. Complexity Analysis
-- [ ] Time Complexity
-- [ ] Space Complexity
+- [x] Time Complexity
+- [x] Space Complexity
 
 ### 03. Arrays and Strings
 - [ ] Introduction to Arrays
