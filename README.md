@@ -26,7 +26,7 @@ A repository documenting my learning and implementation of **Data Structures and
 
 ### 04. Operators and Bit Manipulation
 - [x] Operators
-- [ ] Binary Number System
+- [x] Binary Number System
 - [ ] Bit Manipulation
 
 ### 05. Sorting Algorithms
