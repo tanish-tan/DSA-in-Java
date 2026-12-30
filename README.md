@@ -25,7 +25,7 @@ A repository documenting my learning and implementation of **Data Structures and
 - [x] String Builder
 
 ### 04. Operators and Bit Manipulation
-- [ ] Operators
+- [x] Operators
 - [ ] Binary Number System
 - [ ] Bit Manipulation
 
