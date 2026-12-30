@@ -9,27 +9,30 @@ import java.io.*;
 public class DecToBin
 {
 
-    public static String toDecimal(String binary)
+    public static int toDecimal(int binary)
     {
-        if(binary == 0)
-            return "0";
+        int decimal = 0;
+        int power = 0; // start at 2^0 = 1
 
         while(binary > 0)
         {
-            int temp = binary % 10;
-            
+            int bit = binary % 10;              // take the last bit
+            decimal += bit * Math.pow(2, power); // multiply by 2^power and add
+            power++;                             // move to next power of 2
+            binary = binary / 10;                // drop the last bit
         }
-        
+
+        return decimal;
     }
-    
+
     public static void main(String[] args)
     {
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Enter a binary: ");
-        String binary = sc.nextLine();
-        System.out.println(toDecimal(binary));
+        System.out.println("Enter binary: ");
+        int binary = sc.nextInt();
 
+        System.out.println(toDecimal(binary));
         sc.close();
     }
 }
