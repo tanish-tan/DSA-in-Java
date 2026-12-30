@@ -22,6 +22,7 @@ public class DecToBin
             binary = binary / 10;                // drop the last bit
         }
 
+        System.out.print("Decimal: ");
         return decimal;
     }
 
