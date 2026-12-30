@@ -3,6 +3,7 @@
 Convert a binary input into decimal.
 
 */
+
 import java.util.*;
 import java.io.*;
 
