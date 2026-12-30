@@ -19,10 +19,10 @@ A repository documenting my learning and implementation of **Data Structures and
 - [x] Space Complexity
 
 ### 03. Arrays and Strings
-- [ ] Introduction to Arrays
-- [ ] 2D Arrays
-- [ ] Strings
-- [ ] String Builder
+- [x] Introduction to Arrays
+- [x] 2D Arrays
+- [x] Strings
+- [x] String Builder
 
 ### 04. Operators and Bit Manipulation
 - [ ] Operators
