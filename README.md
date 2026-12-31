@@ -30,9 +30,9 @@ A repository documenting my learning and implementation of **Data Structures and
 - [x] Bit Manipulation
 
 ### 05. Sorting Algorithms
-- [ ] Bubble Sort
-- [ ] Selection Sort
-- [ ] Insertion Sort
+- [x] Bubble Sort
+- [x] Selection Sort
+- [x] Insertion Sort
 
 ### 06. Recursion
 - [ ] Introduction to Recursion
