@@ -35,7 +35,7 @@ A repository documenting my learning and implementation of **Data Structures and
 - [x] Insertion Sort
 
 ### 06. Recursion
-- [ ] Introduction to Recursion
+- [x] Introduction to Recursion
 - [ ] Basic Recursion Problems
 - [ ] Advanced Recursion Problems
 
